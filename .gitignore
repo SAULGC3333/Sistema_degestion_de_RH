@@ -1,0 +1,52 @@
+# ===== .NET =====
+bin/
+obj/
+*.user
+*.suo
+.vs/
+TestResults/
+*.log
+
+# ===== Node / Web / Expo =====
+node_modules/
+dist/
+build/
+.expo/
+.expo-shared/
+web-build/
+*.tsbuildinfo
+npm-debug.log*
+
+# ===== Configuración local y secretos =====
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.Production.json
+*.local
+secrets.json
+*.pfx
+*.key
+*.pem
+
+# ===== Bases de datos locales =====
+*.mdf
+*.ldf
+*.ndf
+*.bak
+*.sqlite
+*.sqlite3
+*.db
+
+# ===== Archivos cargados (expedientes) =====
+backend-api/RHManager.Api/storage/
+storage/
+
+# ===== Herramientas / IDE / SO =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.claude/
+CLAUDE.md
+**/CLAUDE.md
